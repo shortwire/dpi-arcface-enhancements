@@ -1,4 +1,4 @@
-# DPI Crowd Surveillance — Proposed Work (Dummy Implementation)
+# DPI Crowd Surveillance — Proposed Work 
 
 Skeleton PyTorch implementation of the three ArcFace loss enhancements proposed in
 Chapter 3 of *MTech_Synopsis_DPI_Crowd_Surveillance*. Each module modifies only the
